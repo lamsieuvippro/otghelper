@@ -1,0 +1,9 @@
+Package: com.example.pointerhide
+Name: PointerHide
+Version: 0.1.0
+Architecture: iphoneos-arm
+Description: Thu nghiem an con tro chuot
+Maintainer: you
+Author: you
+Section: Tweaks
+Depends: mobilesubstrate
